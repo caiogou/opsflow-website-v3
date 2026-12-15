@@ -337,3 +337,28 @@ a.card:hover, .card.hov:hover { border-color: var(--teal); }
 /* Per-page header backgrounds (07/10/2026): image already dark on the left, so stronger than the shared map plate */
 :where(body:not(:has(.fl))) .band .plate.plate-pg{ background-position: 100% 50%; background-size: cover; opacity: .95; -webkit-mask-image: linear-gradient(to right, transparent 0, #000 30%, #000 100%); mask-image: linear-gradient(to right, transparent 0, #000 30%, #000 100%); }
 @media (max-width: 860px){ :where(body:not(:has(.fl))) .band .plate.plate-pg{ opacity: .45; background-position: 75% 50%; -webkit-mask-image: linear-gradient(to bottom, transparent, #000 35%); mask-image: linear-gradient(to bottom, transparent, #000 35%); } }
+
+/* ── Light body under the dark illustrated band (15/12/2026, founders: cleaner look) ──
+   The band (header) and the footer stay dark. Everything inside <main id="main"> reads the light tokens below. */
+main#main {
+  color-scheme: light;
+  --bg: #fbfcfc; --bg2: #ffffff; --panel: #ffffff;
+  --line: #dde4e8; --line2: #c3ced5;
+  --ink: #0f2a4a; --body: #4a5963; --mute: #5f6b7a;
+  --teal: #12897c; --teal2: #0f766b; --amber: #9a5b00;
+  background: var(--bg); color: var(--body);
+}
+main#main .btn, main#main .steps .n, main#main .tabs a[aria-selected=true], main#main .chip[aria-pressed=true], main#main .cyc li.on b { background: #2fd3bd; color: #032a26; border-color: #2fd3bd; }
+main#main .btn:hover { background: #7ff5df; }
+main#main .pn { backdrop-filter: none; }
+main#main .pn h4 { color: var(--ink); }
+main#main .pn .note, main#main .cyc li small { color: var(--mute); }
+main#main .cyc li b { border-color: var(--line2); }
+main#main .tabs { background: rgba(251,252,252,.94); }
+main#main .notice { background: #fff6e6; border-color: #f0c98d; color: #6b4300; }
+main#main .lesson { background: #e8f7f4; }
+main#main .signals li i { background: #e8f7f4; }
+main#main .close { background: linear-gradient(120deg, #e8f7f4, #ffffff); }
+main#main .team .photo { background: #e8f7f4; }
+/* the home keeps its own palette */
+.hv3 main#main { --teal: #2fd3bd; --teal2: #7ff5df; background: transparent; }
