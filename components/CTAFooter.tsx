@@ -61,8 +61,10 @@ export function CTA({ lang = 'fr', h2, text, kick, primary, secondary }: {
 }
 
 const EN_FOOTER = [
-  { label: 'Solutions', href: '/en/services' },
-  { label: 'How we work', href: '/en/how-we-work' },
+  { label: 'Where we help', href: '/en/services' },
+  { label: 'Leaving SAP APO', href: '/en/leaving-sap-apo' },
+  { label: 'How it works', href: '/en/how-we-work' },
+  { label: 'The network', href: '/en/network' },
   { label: 'Case studies', href: '/en/case-studies' },
   { label: 'Who we help', href: '/en/who-we-help' },
   { label: 'About', href: '/en/about' },

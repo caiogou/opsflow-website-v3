@@ -32,8 +32,8 @@ export default function Page() {
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbLd(META)) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqLd) }} />
       <Band bg="how"
-        crumbs={[{ label: 'Home', href: '/en' }, { label: 'How we work' }]}
-        kick="How we work"
+        crumbs={[{ label: 'Home', href: '/en' }, { label: 'How it works' }]}
+        kick="How it works"
         title={<>From first conversation <em>to measurable results.</em></>}
         lead="Three clear steps, fixed prices, and a senior practitioner at every one of them. Your team stays in charge of the work."
         actions={<>

@@ -9,15 +9,16 @@ type Lang = 'fr' | 'de' | 'en'
 const LABELS: Record<Lang, { services: string; how: string; ressources: string; diagnostic: string; cta: string; menu: string; close: string }> = {
   fr: { services: 'Services', how: 'Notre approche', ressources: 'Ressources', diagnostic: 'Diagnostic', cta: 'Réserver un échange', menu: 'Menu', close: 'Fermer' },
   de: { services: 'Leistungen', how: 'Unser Ansatz', ressources: 'Ressourcen', diagnostic: 'Diagnostik', cta: 'Termin buchen', menu: 'Menü', close: 'Schliessen' },
-  en: { services: 'Solutions', how: 'How we work', ressources: 'Insights', diagnostic: 'Diagnostic', cta: 'Talk to us', menu: 'Menu', close: 'Close' },
+  en: { services: 'Solutions', how: 'How we work', ressources: 'Insights', diagnostic: 'Diagnostic', cta: 'Book a free session', menu: 'Menu', close: 'Close' },
 }
 
-// EN main menu (Behrad's structure, 07/10/2026). FR/DE keep their own menus.
+// EN main menu (structure agreed by the founders on 14/12/2026). FR/DE keep their own menus.
+// Case studies and Who we help stay online and are linked from the home, About and the footer.
 const EN_LINKS = [
-  { label: 'Solutions', href: '/en/services' },
-  { label: 'How we work', href: '/en/how-we-work' },
-  { label: 'Case studies', href: '/en/case-studies' },
-  { label: 'Who we help', href: '/en/who-we-help' },
+  { label: 'Where we help', href: '/en/services' },
+  { label: 'Leaving SAP APO', href: '/en/leaving-sap-apo' },
+  { label: 'How it works', href: '/en/how-we-work' },
+  { label: 'The network', href: '/en/network' },
   { label: 'About', href: '/en/about' },
   { label: 'Insights', href: '/en/insights' },
 ]
