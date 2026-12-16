@@ -27,8 +27,8 @@ export default function Hub() {
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbLd(META)) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(itemList) }} />
       <Band bg="solutions"
-        crumbs={[{ label: 'Home', href: '/en' }, { label: 'Solutions' }]}
-        kick="Solutions"
+        crumbs={[{ label: 'Home', href: '/en' }, { label: 'Where we help' }]}
+        kick="Where we help"
         title={<>Practical solutions for <em>real supply chain challenges.</em></>}
         lead="For growing manufacturing and distribution companies across Europe: we fix how planning, inventory and operations work together, with your team."
         actions={<>

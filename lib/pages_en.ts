@@ -8,14 +8,24 @@ export const LOCATION = 'Nyon, Switzerland'
 
 export type PageMeta = { path: string; title: string; description: string; name: string }
 
-export const PAGE_META: Record<'howWeWork' | 'caseStudies' | 'whoWeHelp' | 'about' | 'contact' | 'solutions', PageMeta> = {
+export const PAGE_META: Record<'howWeWork' | 'caseStudies' | 'whoWeHelp' | 'about' | 'contact' | 'solutions' | 'apo' | 'network', PageMeta> = {
+  apo: {
+    path: '/en/leaving-sap-apo', name: 'Leaving SAP APO',
+    title: 'Leaving SAP APO: the APO to IBP Readiness Diagnostic | OpsFlow',
+    description: 'Mainstream maintenance for SAP APO ends in 2027, with paid extended maintenance to 2030. A three-week, fixed-price diagnostic to plan the move to IBP.',
+  },
+  network: {
+    path: '/en/network', name: 'The network',
+    title: 'The OpsFlow Network: Senior Supply Chain and SAP Specialists',
+    description: 'Independent senior specialists who work under the OpsFlow name and standards, with one OpsFlow lead accountable for the result. How we vet every member.',
+  },
   solutions: {
-    path: '/en/services', name: 'Solutions',
+    path: '/en/services', name: 'Where we help',
     title: 'Supply Chain Solutions for Growing Companies | OpsFlow',
     description: 'S&OP consulting, inventory optimization, supply chain risk, distribution planning and a two-week Supply Chain Health Check for growing companies.',
   },
   howWeWork: {
-    path: '/en/how-we-work', name: 'How we work',
+    path: '/en/how-we-work', name: 'How it works',
     title: 'How We Work: From First Session to Follow-Through',
     description: 'Three steps: a free 45-minute session, a two-week Supply Chain Health Check, then strategy with senior follow-through.',
   },

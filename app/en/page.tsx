@@ -1,15 +1,15 @@
 import type { Metadata } from 'next'
-import HomeFlowLink from '@/components/flowlink/HomeFlowLink'
+import HomeV3 from '@/components/home3/HomeV3'
 
 export const metadata: Metadata = {
-  title: 'OpsFlow Advisory: Supply Chain Strategy and Follow-Through',
+  title: 'OpsFlow Advisory: Senior Supply Chain People, Accountable for the Result',
   description:
-    'Swiss supply chain advisory in Nyon. S&OP/IBP, supply planning, order management and logistics for European companies. Free 45-minute session.',
+    'A senior network of supply chain and SAP planning practitioners in Nyon, Switzerland. One OpsFlow lead answers for the outcome. Free 45-minute session.',
   alternates: {
     canonical: 'https://www.opsflow-advisory.ch/en',
     languages: { fr: 'https://www.opsflow-advisory.ch/fr', de: 'https://www.opsflow-advisory.ch/de', en: 'https://www.opsflow-advisory.ch/en', 'x-default': 'https://www.opsflow-advisory.ch/en' },
   },
-  openGraph: { title: 'OpsFlow Advisory', description: 'Supply chain strategy with senior follow-through.', url: 'https://www.opsflow-advisory.ch/en', type: 'website' },
+  openGraph: { title: 'OpsFlow Advisory', description: 'Senior supply chain people, matched to your problem, accountable for the result.', url: 'https://www.opsflow-advisory.ch/en', type: 'website' },
 }
 
 const homeSchema = {
@@ -26,9 +26,9 @@ const homeSchema = {
 
 export default function Page() {
   return (
-    <main>
+    <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(homeSchema) }} />
-      <HomeFlowLink />
-    </main>
+      <HomeV3 />
+    </>
   )
 }
