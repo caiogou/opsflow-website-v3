@@ -11,7 +11,7 @@ import './flowlink.css'
 
 const inter = Inter({ subsets: ['latin'], weight: ['400', '500', '600', '700', '800'], variable: '--fl-font', display: 'swap' })
 
-const EMAIL = 'caio@opsflow-advisory.ch'
+const EMAIL = 'hello@opsflow-advisory.ch'
 const PLATE_EUROPE = '/img/home_plate_europe.webp'
 const PLATE_GLOBE = '/img/home_plate_globe.webp'
 // 2x versions for retina screens (04/11/2026): the 1x plates looked soft once scaled up.

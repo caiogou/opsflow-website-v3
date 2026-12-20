@@ -1,7 +1,7 @@
 type Lang = 'fr' | 'de' | 'en'
 type Col = { tag: string; title: string; points: string[] }
 
-// Positioning (Caio, 23/set/2026): we do the supply chain strategy, and a senior professional follows the plan,
+// Positioning (23/set/2026): we do the supply chain strategy, and a senior professional follows the plan,
 // runs calls with the client and adjusts the plan to keep it on track.
 const C: Record<Lang, { rubric: string; h2a: string; h2b: string; intro: string; cols: Col[]; vs: string[] }> = {
   en: {
