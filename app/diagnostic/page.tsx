@@ -461,7 +461,7 @@ export default function DiagnosticPage() {
   const [isSample, setIsSample] = useState(false)
   const ccy = useCurrency()
   const L = (x: string) => x.replace(/CHF\s?/g, ccy === 'CHF' ? 'CHF ' : SYMBOL[ccy])
-  // "Random / sample report" (Caio 23/set/2026): fills the 32 answers with a plausible random profile
+  // "Random / sample report" (23/set/2026): fills the 32 answers with a plausible random profile
   // and opens the full report immediately: marked as SAMPLE, no e-mail gate, no lead recorded.
   const runSample = () => {
     const bias = 1.5 + Math.random() * 2.5 // company "maturity" 1.5 to 4.0

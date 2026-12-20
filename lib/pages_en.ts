@@ -3,7 +3,7 @@
 // Case copy is taken verbatim from qa/CASOS_BEHRAD_SECAO_HOME_07OUT.md (checked against the sources on 07/10/2026).
 
 export const BASE = 'https://www.opsflow-advisory.ch'
-export const CONTACT_EMAIL = 'caio@opsflow-advisory.ch'
+export const CONTACT_EMAIL = 'hello@opsflow-advisory.ch'
 export const LOCATION = 'Nyon, Switzerland'
 
 export type PageMeta = { path: string; title: string; description: string; name: string }
@@ -47,7 +47,7 @@ export const PAGE_META: Record<'howWeWork' | 'caseStudies' | 'whoWeHelp' | 'abou
   contact: {
     path: '/en/contact', name: 'Contact',
     title: 'Contact OpsFlow Advisory: Book a Free 45-Minute Session',
-    description: 'Talk to OpsFlow Advisory in Nyon, Switzerland. Book a free 45-minute session, no commitment, or email caio@opsflow-advisory.ch.',
+    description: 'Talk to OpsFlow Advisory in Nyon, Switzerland. Book a free 45-minute session, no commitment, or email hello@opsflow-advisory.ch.',
   },
 }
 
@@ -236,7 +236,7 @@ export const CASES = {
 export const WHO_WE_HELP = {
   rubric: 'Who we help',
   h1: 'Supply chain advisory for growing companies',
-  // TODO Caio/Behrad: replace with the confirmed profile.
+  // TODO: replace with the confirmed profile.
   // Placeholder from the brief: "[confirm with partners: revenue range and key industries]"
   profile: 'Growing manufacturing and distribution companies across Europe.',
   intro: 'Companies whose growth has outpaced the way they plan, buy, store and deliver. We help leadership teams put structure into S&OP/IBP, supply planning, order management and logistics, and then follow it through.',

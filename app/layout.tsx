@@ -25,7 +25,7 @@ const orgSchema = {
   '@type': 'ProfessionalService',
   name: 'OpsFlow Advisory',
   url: 'https://www.opsflow-advisory.ch',
-  email: 'caio@opsflow-advisory.ch',
+  email: 'hello@opsflow-advisory.ch',
   description:
     'Supply chain advisory based in Nyon, Switzerland: senior strategic direction and follow-through on S&OP/IBP, supply planning, order management and logistics. Embedded leadership, not an embedded team.',
   areaServed: [

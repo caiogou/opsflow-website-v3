@@ -17,7 +17,7 @@ const homeSchema = {
   '@type': 'ProfessionalService',
   name: 'OpsFlow Advisory',
   url: 'https://www.opsflow-advisory.ch/en',
-  email: 'caio@opsflow-advisory.ch',
+  email: 'hello@opsflow-advisory.ch',
   description: 'Swiss supply chain advisory in Nyon. S&OP/IBP, supply planning, order management and logistics for European companies.',
   address: { '@type': 'PostalAddress', addressLocality: 'Nyon', addressCountry: 'CH' },
   areaServed: { '@type': 'Place', name: 'Europe' },

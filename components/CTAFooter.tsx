@@ -81,7 +81,7 @@ export function Footer({ lang = 'fr' }: { lang?: Lang }) {
         { label: t.fServices, href: `${base}/services` },
         { label: t.fHow, href: `${base || '/fr'}#how` },
         { label: t.fRessources, href: `${base}/ressources` },
-        { label: t.fContact, href: 'mailto:caio@opsflow-advisory.ch' },
+        { label: t.fContact, href: 'mailto:hello@opsflow-advisory.ch' },
       ]
   return (
     <>

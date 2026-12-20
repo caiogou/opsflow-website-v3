@@ -9,7 +9,7 @@ export const metadata: Metadata = pageMetadata(META)
 
 // No form on purpose: /api/lead forwards any JSON to the Supabase RPC opsflow_capturar_lead, which is built for the
 // diagnostic lead (origem/email/empresa/score...). It is not confirmed that it stores a free-text message or notifies
-// anyone, so contact goes through Calendly and email until a contact form is agreed with Caio.
+// anyone, so contact goes through Calendly and email until a contact form is agreed.
 export default function Page() {
   const contactLd = {
     '@context': 'https://schema.org',

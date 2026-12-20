@@ -5,7 +5,7 @@ type Lang = 'fr' | 'de' | 'en'
 type NodeKey = 'top' | 'right' | 'bottom' | 'left'
 type Info = { title: string; text: string; link: string; cta: string }
 
-// Interactive practice-area diagram (23/set/2026 · Caio: "make it interactive on hover").
+// Interactive practice-area diagram (23/set/2026: interactive on hover).
 const INFO: Record<Lang, Record<NodeKey, Info>> = {
   en: {
     top: { title: 'Planning Excellence', text: 'S&OP / IBP design, demand–supply balance and a monthly cycle that produces decisions — we run it with you and keep it on track.', link: '/en/services/s-op-consulting', cta: 'S&OP consulting' },

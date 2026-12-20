@@ -2,7 +2,7 @@ import type { ReactNode } from 'react'
 
 type Lang = 'fr' | 'de' | 'en'
 
-// 23/set/2026: removed "MIT", "20+ years EMEA & LATAM" and "4 practice areas" (Caio). Only verifiable facts.
+// 23/set/2026: removed "MIT", "20+ years EMEA & LATAM" and "4 practice areas". Only verifiable facts.
 const C: Record<Lang, { id: string; num: ReactNode; label: string }[]> = {
   fr: [
     { id: 'senior', num: 'Senior', label: 'Chaque appel mené par un expert senior' },
